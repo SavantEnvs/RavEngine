@@ -1,0 +1,1 @@
+<rml><head><title>t</title><style>body{width:100%;color:#ff0000;margin:1em 2px;} .a:hover>div#x{decorator:gradient(horizontal #fff #000);transform:rotate(45deg) translateX(3px);} @media (min-width:100px){p{display:none}}</style></head><body><div class="a" id="x" style="padding:3px">hello <span>world</span></div><p>x</p></body></rml>

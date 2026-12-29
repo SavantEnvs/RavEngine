@@ -1,0 +1,1 @@
+@spritesheet s{src:a.png;a:0px 0px 1px 1px;} @keyframes k{from{opacity:0}to{opacity:1}} div{animation:1s k;font-size:12dp;flex:1 1 auto;box-shadow:#000 1px 1px 2px 0px;}

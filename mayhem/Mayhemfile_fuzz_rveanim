@@ -1,0 +1,10 @@
+project: savantenvs/RavEngine
+target: fuzz_rveanim
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rveanim/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rveanim
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/fuzz_rveanim/fuzz_rveanim.dict

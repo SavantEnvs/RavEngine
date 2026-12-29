@@ -1,0 +1,9 @@
+project: savantenvs/RavEngine
+target: fuzz_rmlui
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rmlui/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rmlui
+    libfuzzer: true
+    timeout: 10

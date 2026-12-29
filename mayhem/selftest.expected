@@ -1,0 +1,17 @@
+dds result=0 w=8 h=8 mips=4 fmt=71
+dds mip size=32
+dds mip size=8
+dds mip size=8
+dds mip size=8
+dds bad=-1
+stbi w=2 h=1 px0=255,0,0,255 px1=0,0,255,255
+stbi junk=(nil)
+exr rc=0 version=2 tiled=1
+exr bad=-1
+exr load w=2 h=2 p0=1.00,0.50,0.00,1.00 p3=1.00,0.50,0.00,1.00
+simdjson sum=6 c=hi
+simdjson d=2.5
+simdjson bad=1
+rvem verts=3 idx=3 used=124 p2=2.0,3.0,4.0 i2=2
+rves root=root children=1 child=child ty=1.0
+rvea name=walk dur=2.0 tps=24.0 tracks=1 t=2 r=1 s=1 t1x=1.0

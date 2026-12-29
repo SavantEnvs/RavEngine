@@ -1,0 +1,10 @@
+project: savantenvs/RavEngine
+target: fuzz_simdjson
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_simdjson/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_simdjson
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/deps/OpenXR-SDK/src/external/jsoncpp/src/test_lib_json/fuzz.dict
